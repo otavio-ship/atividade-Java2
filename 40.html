@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alterar todos os parágrafos</title>
+</head>
+
+<body>
+    <p>halo</p>
+    <p>ola</p>
+    <p>oi</p>
+    <button onclick="alterarParagrafos()">Alterar todos</button>
+
+    <script>
+        function alterarParagrafos() {
+            const paragrafos = document.getElementsByTagName("p");
+            for (let i = 0; i < paragrafos.length; i++) {
+                paragrafos[i].innerText = "Alterado!";
+            }
+        }
+    </script>
+</body>
+
+</html>

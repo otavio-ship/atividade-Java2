@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adivinhação</title>
+</head>
+
+<body>
+    <button onclick="gerarNumero()">Gerar número</button>
+    <p id="resultado"></p>
+
+    <script>
+        function gerarNumero() {
+            const numero = parseInt(Math.random() * 100) + 1;
+            document.getElementById("resultado").innerText = "Número gerado: " + numero;
+        }
+    </script>
+</body>
+
+</html>

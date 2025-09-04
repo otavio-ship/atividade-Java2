@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do List</title>
+</head>
+
+<body>
+    <input type="text" id="novaTarefa" placeholder="Digite uma tarefa">
+    <button onclick="adicionarTarefa()">Adicionar tarefa</button>
+    <ul id="listaTarefas"></ul>
+
+    <script>
+        function adicionarTarefa() {
+            const input = document.getElementById("novaTarefa");
+            const ul = document.getElementById("listaTarefas");
+            if (input.value !== "") {
+                ul.innerHTML += "<li>" + input.value + "</li>";
+                input.value = "";
+            }
+        }
+    </script>
+</body>
+
+</html>

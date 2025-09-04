@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrossel Simples</title>
+</head>
+
+<body>
+    <img id="carrosselImagem" src="img/imagem1.jpg" alt="Carrossel" style="width:300px;height:auto;">
+    <button onclick="proximaImagem()">Próximo</button>
+
+    <script>
+        const imagens = ["img/imagem1.jpg", "img/image2.jpg", "img/imagem3.jpg"];
+        let indiceAtual = 0;
+        function proximaImagem() {
+            indiceAtual++;
+            if (indiceAtual >= imagens.length) {
+                indiceAtual = 0;
+            }
+            document.getElementById("carrosselImagem").src = imagens[indiceAtual];
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <img id="minhaImagem" src="imagem1.jpg" alt="Imagem" style="width:300px;height:auto;">
+    <button onclick="trocarImagem()">Trocar imagem</button>
+
+    <script>
+        let imagemAtual = 1;
+        function trocarImagem() {
+            const img = document.getElementById("minhaImagem");
+            if (imagemAtual === 1) {
+                img.src = "img/imagem2.jpg";
+                imagemAtual = 2;
+            } else {
+                img.src = "img/imagem1.jpg";
+                imagemAtual = 1;
+            }
+        }
+    </script>
+</body>
+</html>

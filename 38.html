@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Soma</title>
+</head>
+
+<body>
+    <input type="number" id="valor1" placeholder="Valor 1">
+    <input type="number" id="valor2" placeholder="Valor 2">
+    <button onclick="somar()">Somar</button>
+    <p id="resultado"></p>
+
+    <script>
+        function somar() {
+            const v1 = Number(document.getElementById('valor1').value);
+            const v2 = Number(document.getElementById('valor2').value);
+            document.getElementById('resultado').innerText = "Resultado: " + (v1 + v2);
+        }
+    </script>
+</body>
+
+</html>

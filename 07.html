@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <button onclick="mostrarNome()">Mostrar valor</button>
+    <p id="meuParagrafo">Otavio</p>
+
+    <script>
+        function mostrarNome() {
+            const texto = document.getElementById('meuParagrafo').innerText;
+            alert("Quantidade de caracteres: " + texto.length);
+        }
+    </script>
+</body>
+
+</html>

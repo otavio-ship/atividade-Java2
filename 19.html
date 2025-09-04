@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+        #Quadrado {
+            width: 100px;
+            height: 100px;
+            background-color: gray;
+        }
+    </style>
+    <div id="mudarCor"></div>
+    <button onclick="Mudaracor()">Mudar a cor</button>
+
+    <script>
+        function Mudaracor() {
+            const cores = [
+                "red",
+                "green",
+                "blue",
+                "yellow",
+                "purple",
+                "orange",
+                "pink",
+                "cyan",
+                "brown"
+            ]
+
+            let randomico = Math.floor(Math.random() * cores.length);
+            document.getElementById("Quadrado").style.backgroundColor = cores[randomico];
+        }
+    </script>
+</body>
+
+</html>

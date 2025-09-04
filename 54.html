@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Dobro</title>
+</head>
+
+<body>
+    <input type="number" id="Numero" placeholder="Digite um número">
+    <button onclick="mostrarDobro()">Mostrar dobro</button>
+    <p id="resultado"></p>
+
+    <script>
+        function mostrarDobro() {
+            const valor = Number(document.getElementById("meuNumero").value);
+            document.getElementById("resultado").innerText = "Dobro: " + (valor * 2);
+        }
+    </script>
+</body>
+</html>

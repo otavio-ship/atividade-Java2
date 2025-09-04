@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="mostrarDataHora()">mostrar Hora</button>
+    <h2 id="dataHora"></h2> 
+<script>
+    function mostrarDataHora() {
+        const agora = new Date()
+        const horas = agora.getHours()
+        const minutos = agora.getMinutes()
+        const segundos = agora.getSeconds()
+        document.getElementById('dataHora').innerText = `${horas}:${minutos}:${segundos}`
+    }
+</script>
+
+</body>
+</html>
